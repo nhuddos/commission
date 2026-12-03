@@ -17,8 +17,8 @@ export const PRICES: Record<Finish, Record<Framing, number>> = {
 export const CHIBI_PRICE = 30
 
 export const ADDONS = [
-  { id: 'pose', label: 'Detailed pose' },
-  { id: 'background', label: 'Detailed background' },
+  { id: 'pose', label: 'Detailed pose', price: 15 },
+  { id: 'background', label: 'Detailed background', price: 40 },
 ] as const
 
 export const TURNAROUND = '1–3 weeks'

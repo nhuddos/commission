@@ -72,7 +72,7 @@ export function PriceSheet({ currency, onCurrency, rates, liveRates }: Props) {
                 {ADDONS.map((a) => (
                   <li key={a.id} className="flex items-baseline justify-between gap-4 text-lg">
                     <span className="font-medium">{a.label}</span>
-                    <span className="font-extrabold whitespace-nowrap tabular-nums">60% of base / character</span>
+                    <span className="font-extrabold whitespace-nowrap tabular-nums">+{fmt(a.price)}</span>
                   </li>
                 ))}
               </ul>

@@ -10,14 +10,14 @@ export type Artwork = {
 }
 
 export const PRICES: Record<Finish, Record<Framing, number>> = {
-  sketch: { bust: 20, torso: 40, fullbody: 50 },
-  rendered: { bust: 50, torso: 65, fullbody: 100 },
+  sketch: { bust: 15, torso: 30, fullbody: 45 },
+  rendered: { bust: 40, torso: 55, fullbody: 100 },
 }
 
-export const CHIBI_PRICE = 40
+export const CHIBI_PRICE = 30
 
 export const ADDONS = [
-  { id: 'pose', label: 'Detailed pose', price: 20 },
+  { id: 'pose', label: 'Detailed pose', price: 15 },
   { id: 'background', label: 'Detailed background', price: 40 },
 ] as const
 

@@ -78,11 +78,11 @@ export function PriceSheet({ currency, onCurrency, rates, liveRates }: Props) {
               </ul>
             </div>
             <div className="border-[2.5px] border-ink bg-pink p-5 sm:p-6">
-              <h3 className="font-hand text-3xl leading-none uppercase">A whole crew?</h3>
+              <h3 className="font-hand text-3xl leading-none uppercase">More than one character?</h3>
               <p className="mt-3 text-lg leading-snug">
-                The base price is multiplied by how many characters are in the scene.
+                The prices of each added character is 60% of the base price.
               </p>
-              <p className="mt-2 font-semibold">2 rendered busts = 2 × {fmt(50)} = {fmt(100)}</p>
+              <p className="mt-2 font-semibold">2 rendered busts = 2 × 60% × {fmt(50)} = {fmt(60)}</p>
             </div>
           </div>
         </div>

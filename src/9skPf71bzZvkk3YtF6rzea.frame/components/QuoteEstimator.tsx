@@ -26,7 +26,8 @@ export function QuoteEstimator({ open, onSend, currency, onCurrency, rates }: Pr
 
   const base = piece === 'chibi' ? CHIBI_PRICE : PRICES[finish][piece]
   const chosenAddons = ADDONS.filter((a) => addons.includes(a.id))
-  const total = base * characters + chosenAddons.reduce((s, a) => s + a.price, 0)
+  const addonPrice = base * 0.6 * characters
+  const total = base * characters + chosenAddons.length * addonPrice
 
   const pieceLabel = piece === 'chibi' ? 'Chibi' : `${finish === 'rendered' ? 'Rendered' : 'Sketch'} ${FRAMING_LABEL[piece].toLowerCase()}`
   const summary =
@@ -143,7 +144,7 @@ export function QuoteEstimator({ open, onSend, currency, onCurrency, rates }: Pr
                       }`}
                     >
                       {on && <Check className="h-4 w-4" strokeWidth={3} aria-hidden />}
-                      {a.label} +{fmt(a.price)}
+                      {a.label} +{fmt(addonPrice)}
                     </button>
                   )
                 })}
@@ -175,7 +176,7 @@ export function QuoteEstimator({ open, onSend, currency, onCurrency, rates }: Pr
               {chosenAddons.map((a) => (
                 <div key={a.id} className="flex justify-between gap-4">
                   <dt className="text-ink-soft">{a.label}</dt>
-                  <dd className="font-semibold whitespace-nowrap tabular-nums">+{fmt(a.price)}</dd>
+                  <dd className="font-semibold whitespace-nowrap tabular-nums">+{fmt(addonPrice)}</dd>
                 </div>
               ))}
             </dl>

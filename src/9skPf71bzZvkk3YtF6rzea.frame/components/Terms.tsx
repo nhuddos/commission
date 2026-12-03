@@ -52,8 +52,8 @@ export function Terms() {
   )
 }
 
-const WILL = ['Humans', 'A/M characters', 'OCs', 'Mild gore', 'Slight NSFW']
-const WONT = ['Heavy armors', 'Mechas', 'Furries', 'Heavy NSFW']
+const WILL = ['Humans', 'A/M characters', 'OCs', 'Mild gore', 'Slight NSFW', 'Furries']
+const WONT = ['Heavy armors', 'Mechas', 'Heavy NSFW']
 
 const TERMS = [
   'I accept payment through PayPal invoice in US$ (or bank transfer if you live in Vietnam or Europe).',
